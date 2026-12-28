@@ -49,6 +49,17 @@ cp -r game-agent-skills/skills/* ~/.agents/skills/    # Shared (Antigravity / Co
 # or: cp -r game-agent-skills/skills/* ~/.cursor/skills/   # Cursor
 ```
 
+### Install as a Claude Code plugin (this fork)
+
+This fork adds a `.claude-plugin/` manifest, so the 24 skills install as one plugin:
+
+```text
+/plugin marketplace add kyuuu410/game-agent-skills
+/plugin install game-agent-skills@game-agent-skills
+```
+
+Plugins installed on your computer do not reach cloud sessions (claude.ai/code). For those, add this repository at `claude.ai/customize/plugins`, then start a new session.
+
 ---
 
 ## 📦 Built-in Game Agent Skills (24 Original MIT Skills)

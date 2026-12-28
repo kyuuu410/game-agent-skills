@@ -1,0 +1,15 @@
+{
+  "name": "game-agent-skills",
+  "owner": {
+    "name": "kyuuu410"
+  },
+  "description": "Claude Code plugin packaging of johunsang/game-agent-skills: 24 MIT game-development skills (EN/KO).",
+  "plugins": [
+    {
+      "name": "game-agent-skills",
+      "source": "./",
+      "description": "24 MIT game-development skills (EN/KO) covering design, art pipelines, combat and engineering, performance, accessibility, licensing, and release.",
+      "category": "development"
+    }
+  ]
+}

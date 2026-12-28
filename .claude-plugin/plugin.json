@@ -1,0 +1,23 @@
+{
+  "name": "game-agent-skills",
+  "version": "1.0.0",
+  "description": "24 MIT game-development skills (EN/KO): design loop, level graybox, economy balance, NPC AI, combat feel, camera, physics, netcode, save state, shaders, pixel art, 3D PBR, animation, UI motion, audio, performance, accessibility, license audit, trailer, and store release.",
+  "author": {
+    "name": "johunsang",
+    "url": "https://github.com/johunsang"
+  },
+  "homepage": "https://github.com/johunsang/game-agent-skills",
+  "repository": "https://github.com/johunsang/game-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "game-development",
+    "game-design",
+    "combat",
+    "shaders",
+    "pixel-art",
+    "netcode",
+    "performance",
+    "accessibility",
+    "release"
+  ]
+}

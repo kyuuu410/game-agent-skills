@@ -49,6 +49,17 @@ cp -r game-agent-skills/skills/* ~/.agents/skills/    # 공용 (Antigravity / Co
 # 또는: cp -r game-agent-skills/skills/* ~/.cursor/skills/   # Cursor
 ```
 
+### Claude Code 플러그인으로 설치 (이 포크)
+
+이 포크에는 `.claude-plugin/` 매니페스트가 들어 있어서 스킬 24종을 플러그인 하나로 설치할 수 있습니다.
+
+```text
+/plugin marketplace add kyuuu410/game-agent-skills
+/plugin install game-agent-skills@game-agent-skills
+```
+
+내 컴퓨터에 설치한 플러그인은 클라우드 세션(claude.ai/code)에 적용되지 않습니다. 클라우드에서 쓰려면 `claude.ai/customize/plugins`에서 이 저장소를 추가한 뒤 새 세션을 시작하세요.
+
 ---
 
 ## 📦 내장 게임 AI 스킬 24종 (100% 자체 제작 · MIT)
